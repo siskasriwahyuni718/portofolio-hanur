@@ -1,0 +1,533 @@
+/* Wedding Invitation Custom Styles */
+
+:root {
+    --burgundy: #8B1538;
+    --dark-burgundy: #6B0F2A;
+    --gold: #D4AF37;
+    --light-gold: #F4E4C1;
+    --cream: #FFF8E7;
+    --dark-text: #2C2C2C;
+    --light-text: #666;
+}
+
+/* Hero Section */
+.wedding-hero {
+    background: linear-gradient(135deg, var(--burgundy) 0%, var(--dark-burgundy) 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.wedding-hero .content {
+    text-align: center;
+    color: white;
+}
+
+.wedding-date-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 3em;
+    font-family: 'Georgia', serif;
+}
+
+.date-number {
+    font-size: 8em;
+    font-weight: bold;
+    line-height: 1;
+    color: var(--gold);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.date-divider {
+    width: 100px;
+    height: 2px;
+    background: var(--gold);
+    margin: 0.5em 0;
+}
+
+.date-month {
+    font-size: 2em;
+    letter-spacing: 0.3em;
+    color: white;
+}
+
+.date-year {
+    font-size: 2.5em;
+    color: var(--light-gold);
+}
+
+.couple-names h2 {
+    font-size: 4em;
+    color: white;
+    letter-spacing: 0.2em;
+    margin-bottom: 0.3em;
+    font-family: 'Georgia', serif;
+}
+
+.couple-names .tagline {
+    font-size: 1.2em;
+    color: var(--light-gold);
+    font-style: italic;
+    letter-spacing: 0.1em;
+}
+
+/* Invitation Section */
+.invitation-header {
+    text-align: center;
+    padding: 2em 0;
+}
+
+.dear-guest {
+    font-size: 1.2em;
+    color: var(--burgundy);
+    font-style: italic;
+    margin-bottom: 1em;
+}
+
+.couple-names-sub {
+    color: var(--burgundy);
+    font-size: 2.5em;
+    margin: 0.5em 0;
+    font-family: 'Georgia', serif;
+}
+
+.quran-verse {
+    max-width: 800px;
+    margin: 2em auto;
+    padding: 2em;
+    background: var(--cream);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+}
+
+.quran-verse .arabic {
+    font-size: 1.5em;
+    line-height: 2;
+    color: var(--dark-text);
+    margin-bottom: 1em;
+    text-align: center;
+    direction: rtl;
+}
+
+.quran-verse .translation {
+    font-style: italic;
+    color: var(--light-text);
+    line-height: 1.8;
+    margin-bottom: 0.5em;
+}
+
+.quran-verse .verse-ref {
+    text-align: right;
+    color: var(--burgundy);
+    font-weight: bold;
+}
+
+/* Couple Section */
+.couple-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3em;
+    flex-wrap: wrap;
+    padding: 2em 0;
+}
+
+.bride-section, .groom-section {
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    text-align: center;
+}
+
+.couple-photo {
+    width: 250px;
+    height: 250px;
+    margin: 0 auto 1.5em;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid var(--gold);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.couple-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ampersand {
+    font-size: 5em;
+    color: var(--burgundy);
+    font-family: 'Georgia', serif;
+    font-weight: bold;
+}
+
+.couple-desc {
+    font-style: italic;
+    color: var(--light-text);
+    margin: 1em 0 0.5em;
+}
+
+.parents {
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+/* Event Details */
+.event-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    margin-top: 2em;
+}
+
+.event-item {
+    background: white;
+    padding: 2em;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border-left: 5px solid var(--burgundy);
+}
+
+.event-item h3 {
+    color: var(--burgundy);
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+
+.event-time {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: var(--dark-text);
+    margin: 0.5em 0;
+}
+
+.event-date {
+    color: var(--light-text);
+    margin: 0.5em 0;
+}
+
+.event-venue {
+    color: var(--dark-text);
+    line-height: 1.6;
+    margin: 1em 0;
+}
+
+/* Countdown */
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    flex-wrap: wrap;
+    padding: 2em 0;
+}
+
+.countdown-item {
+    text-align: center;
+    min-width: 120px;
+}
+
+.countdown-number {
+    font-size: 4em;
+    font-weight: bold;
+    color: var(--burgundy);
+    background: var(--cream);
+    border: 3px solid var(--gold);
+    border-radius: 10px;
+    padding: 0.3em 0.5em;
+    min-width: 120px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.countdown-label {
+    font-size: 1.2em;
+    color: var(--light-text);
+    margin-top: 0.5em;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+/* Timeline */
+.timeline {
+    max-width: 700px;
+    margin: 2em auto;
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 2em;
+    margin-bottom: 2em;
+    border-left: 3px solid var(--gold);
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -8px;
+    top: 0;
+    width: 14px;
+    height: 14px;
+    background: var(--burgundy);
+    border-radius: 50%;
+    border: 3px solid var(--gold);
+}
+
+.timeline-item h4 {
+    color: var(--burgundy);
+    font-size: 1.3em;
+    margin-bottom: 0.5em;
+}
+
+.timeline-item p {
+    color: var(--light-text);
+    line-height: 1.6;
+}
+
+/* RSVP Form */
+.rsvp-form {
+    max-width: 600px;
+    margin: 2em auto;
+}
+
+.rsvp-form input[type="text"],
+.rsvp-form select,
+.rsvp-form textarea {
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    padding: 1em;
+    width: 100%;
+    transition: border-color 0.3s;
+}
+
+.rsvp-form input[type="text"]:focus,
+.rsvp-form select:focus,
+.rsvp-form textarea:focus {
+    border-color: var(--burgundy);
+    outline: none;
+}
+
+.success-message {
+    background: #d4edda;
+    color: #155724;
+    padding: 1em;
+    border-radius: 5px;
+    margin-top: 1em;
+    text-align: center;
+}
+
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5em;
+    padding: 2em 0;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    aspect-ratio: 1;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Gift Section */
+.gift-container {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    flex-wrap: wrap;
+    padding: 2em 0;
+}
+
+.gift-item {
+    background: white;
+    padding: 2em;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    min-width: 280px;
+    border: 2px solid var(--gold);
+}
+
+.gift-item h3 {
+    color: var(--burgundy);
+    margin-bottom: 1em;
+}
+
+.account-name {
+    font-weight: bold;
+    color: var(--dark-text);
+    margin: 0.5em 0;
+}
+
+.account-number {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--burgundy);
+    background: var(--cream);
+    padding: 0.5em;
+    border-radius: 5px;
+    margin: 1em 0;
+    font-family: monospace;
+}
+
+.copy-btn {
+    background: var(--burgundy);
+    color: white;
+    border: none;
+    padding: 0.7em 1.5em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.copy-btn:hover {
+    background: var(--dark-burgundy);
+}
+
+/* Guest Book */
+.guestbook-form {
+    max-width: 700px;
+    margin: 2em auto;
+}
+
+.guestbook-messages {
+    max-width: 800px;
+    margin: 3em auto 0;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.message-item {
+    background: white;
+    padding: 1.5em;
+    border-radius: 10px;
+    margin-bottom: 1em;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    border-left: 4px solid var(--gold);
+}
+
+.message-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5em;
+}
+
+.message-header strong {
+    color: var(--burgundy);
+}
+
+.message-status {
+    padding: 0.3em 0.8em;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: bold;
+}
+
+.message-status.hadir {
+    background: #d4edda;
+    color: #155724;
+}
+
+.message-status.tidak-hadir {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.message-text {
+    color: var(--dark-text);
+    line-height: 1.6;
+    margin: 0.5em 0;
+}
+
+.message-time {
+    font-size: 0.85em;
+    color: var(--light-text);
+    font-style: italic;
+}
+
+/* Thank You Section */
+.couple-signature {
+    margin-top: 2em;
+    font-size: 1.5em;
+    color: var(--burgundy);
+    font-family: 'Georgia', serif;
+    font-style: italic;
+}
+
+/* Button Overrides */
+.button.primary {
+    background-color: var(--burgundy);
+    border-color: var(--burgundy);
+}
+
+.button.primary:hover {
+    background-color: var(--dark-burgundy);
+    border-color: var(--dark-burgundy);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .date-number {
+        font-size: 5em;
+    }
+    
+    .couple-names h2 {
+        font-size: 2.5em;
+    }
+    
+    .ampersand {
+        font-size: 3em;
+    }
+    
+    .countdown-number {
+        font-size: 3em;
+        min-width: 90px;
+    }
+    
+    .countdown-container {
+        gap: 1em;
+    }
+    
+    .couple-container {
+        gap: 2em;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .date-number {
+        font-size: 4em;
+    }
+    
+    .couple-names h2 {
+        font-size: 2em;
+        letter-spacing: 0.1em;
+    }
+    
+    .countdown-number {
+        font-size: 2.5em;
+        min-width: 70px;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1em;
+    }
+}
